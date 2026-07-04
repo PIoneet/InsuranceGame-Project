@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="InsuranceGame/InsuranceGame.vcxproj" Id="70dfd018-3f6d-430d-8acd-98bf22bc011e" />
+  <Project Path="InsuranceLib/InsuranceLib.vcxproj" Id="b6559b79-3176-407c-894e-3252bbc17a9b" />
+  <Project Path="InsuranceServer/InsuranceServer.vcxproj" Id="8592adbe-3fd0-4d15-92e2-3a7050f99f37" />
+</Solution>
